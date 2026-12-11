@@ -1,0 +1,61 @@
+[
+ {
+  "id": 1,
+  "module": "Modul 1",
+  "title": "Dasar Bahasa Arab",
+  "goal": "Membedakan isim, fi’il, dan huruf.",
+  "body": "Kata Arab ada tiga: isim (nama atau benda), fi’il (pekerjaan dan waktu), dan huruf (bermakna bila bersama kata lain).",
+  "examples": [
+   "كَتَبَ — telah menulis (fi’il)",
+   "مُحَمَّدٌ — Muhammad (isim)",
+   "فِي — di (huruf)"
+  ],
+  "mistake": "Mengira kata kerja dalam bahasa Indonesia selalu fi’il. Cek ciri: ada waktu dan pekerjaan.",
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": 2,
+  "module": "Modul 2",
+  "title": "Nahwu: Mubtada’ dan Khobar",
+  "goal": "Menentukan mubtada’, khobar, dan tanda rafa’nya.",
+  "body": "Mubtada’ adalah isim marfu’ di awal kalimat. Khobar menyempurnakan maknanya. Keduanya marfu’, tandanya dhammah bila mufrad.",
+  "examples": [
+   "زَيْدٌ قَائِمٌ — Zaid berdiri",
+   "اَلْعِلْمُ نُورٌ — Ilmu itu cahaya"
+  ],
+  "mistake": "Tertukar mubtada’ dengan fa’il. Fa’il datang setelah fi’il; mubtada’ berawal isim.",
+  "game": "irab",
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": 3,
+  "module": "Modul 3",
+  "title": "Sharaf: Madhi dan Mudhari’",
+  "goal": "Mengenali dan menyusun perubahan fi’il madhi ke mudhari’ dan masdar.",
+  "body": "Madhi bermakna lampau. Mudhari’ diawali huruf أ ن ي ت dan bermakna sedang atau akan. Masdar adalah kata benda dari pekerjaan.",
+  "examples": [
+   "نَصَرَ — يَنْصُرُ — نَصْرًا",
+   "كَتَبَ — يَكْتُبُ — كِتَابَةً"
+  ],
+  "mistake": "Menganggap huruf awal ي bagian dari akar kata. Ia tanda mudhari’.",
+  "game": "tashrif",
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": 4,
+  "module": "Modul 4",
+  "title": "Baca Kalimat",
+  "goal": "Menerapkan nahwu pada teks tanpa harakat.",
+  "body": "Saat membaca teks tanpa harakat: tentukan jenis kata dulu, lalu kedudukannya, lalu harakat akhirnya.",
+  "examples": [
+   "العلم نور",
+   "الصدق منجاة"
+  ],
+  "mistake": "Langsung menebak harakat sebelum menentukan kedudukan kata.",
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ }
+]

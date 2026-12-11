@@ -1,0 +1,304 @@
+[
+ {
+  "id": "a1",
+  "chapter": 1,
+  "type": "multiple_choice",
+  "question": "كَتَبَ termasuk jenis kata apa?",
+  "options": [
+   "Isim",
+   "Fi’il",
+   "Huruf"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Isim menunjukkan nama atau benda tanpa terikat waktu. كَتَبَ menunjukkan pekerjaan.",
+   "Benar. كَتَبَ berarti ‘telah menulis’: ada pekerjaan dan waktu lampau, ciri fi’il.",
+   "Huruf tidak bermakna utuh sendirian, sedangkan كَتَبَ bermakna sendiri."
+  ],
+  "errorTag": "isim-fi’il",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "a2",
+  "chapter": 1,
+  "type": "multiple_choice",
+  "question": "فِي (di) termasuk jenis kata apa?",
+  "options": [
+   "Isim",
+   "Fi’il",
+   "Huruf"
+  ],
+  "answer": 2,
+  "explanations": [
+   "فِي tidak bisa menjadi mubtada’ dan tidak menunjuk benda.",
+   "فِي tidak menunjukkan pekerjaan dan waktu.",
+   "Benar. Huruf baru bermakna jika bersama kata lain."
+  ],
+  "errorTag": "isim-fi’il",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "a3",
+  "chapter": 1,
+  "type": "multiple_choice",
+  "question": "مُحَمَّدٌ termasuk jenis kata apa?",
+  "options": [
+   "Isim",
+   "Fi’il",
+   "Huruf"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Benar. Nama orang adalah isim; tanwin juga ciri isim.",
+   "Tidak ada pekerjaan dan waktu pada nama orang.",
+   "Huruf tidak menerima tanwin."
+  ],
+  "errorTag": "isim-fi’il",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "b1",
+  "chapter": 2,
+  "type": "multiple_choice",
+  "question": "Pada kalimat زَيْدٌ قَائِمٌ, mana mubtada’?",
+  "options": [
+   "زَيْدٌ",
+   "قَائِمٌ",
+   "Tidak ada"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Benar. Isim marfu’ di awal kalimat disebut mubtada’.",
+   "قَائِمٌ (yang berdiri) menyempurnakan makna, jadi ia khobar.",
+   "Ada: زَيْدٌ sebagai mubtada’."
+  ],
+  "errorTag": "tertukar mubtada’-khobar",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "b2",
+  "chapter": 2,
+  "type": "multiple_choice",
+  "question": "Apa tanda i’rab mubtada’ mufrad?",
+  "options": [
+   "Dhammah",
+   "Fathah",
+   "Kasrah"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Benar. Mubtada’ marfu’, tanda rafa’nya dhammah.",
+   "Fathah tanda nashab (mis. maf’ul bih), bukan rafa’.",
+   "Kasrah tanda jar."
+  ],
+  "errorTag": "tanda i’rab",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "b3",
+  "chapter": 2,
+  "type": "true_false",
+  "question": "Mubtada’ boleh berupa fi’il.",
+  "options": [
+   "Benar",
+   "Salah"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Keliru. Mubtada’ harus isim.",
+   "Benar. Kalimat yang berawal fi’il disebut jumlah fi’liyyah."
+  ],
+  "errorTag": "mubtada’-fi’il",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "b4",
+  "chapter": 2,
+  "type": "true_false",
+  "question": "Pada اَلْعِلْمُ نُورٌ, mana khobar?",
+  "options": [
+   "اَلْعِلْمُ",
+   "نُورٌ"
+  ],
+  "answer": 1,
+  "explanations": [
+   "اَلْعِلْمُ yang dibicarakan, jadi mubtada’.",
+   "Benar. نُورٌ memberi kabar tentang mubtada’."
+  ],
+  "errorTag": "tertukar mubtada’-khobar",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "b5",
+  "chapter": 2,
+  "type": "multiple_choice",
+  "question": "قَائِمٌ pada زَيْدٌ قَائِمٌ berkedudukan sebagai…",
+  "options": [
+   "Mubtada’",
+   "Khobar",
+   "Fa’il"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Mubtada’ sudah diisi زَيْدٌ.",
+   "Benar. Ia menyempurnakan makna mubtada’.",
+   "Fa’il adalah pelaku setelah fi’il; di sini tidak ada fi’il."
+  ],
+  "errorTag": "tertukar fa’il-mubtada’",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "c1",
+  "chapter": 3,
+  "type": "multiple_choice",
+  "question": "نَصَرَ termasuk bentuk fi’il apa?",
+  "options": [
+   "Madhi",
+   "Mudhari’",
+   "Amr"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Benar. Menunjukkan pekerjaan lampau, berakhir fathah.",
+   "Mudhari’ diawali أ ن ي ت, mis. يَنْصُرُ.",
+   "Amr berarti perintah, mis. اُنْصُرْ."
+  ],
+  "errorTag": "madhi-mudhari’",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "c2",
+  "chapter": 3,
+  "type": "multiple_choice",
+  "question": "يَكْتُبُ termasuk bentuk fi’il apa?",
+  "options": [
+   "Madhi",
+   "Mudhari’",
+   "Amr"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Madhi tidak diawali huruf mudhara’ah.",
+   "Benar. Berawalan ي dan bermakna sedang atau akan.",
+   "Amr bermakna perintah."
+  ],
+  "errorTag": "madhi-mudhari’",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "c3",
+  "chapter": 3,
+  "type": "true_false",
+  "question": "Fi’il madhi menunjukkan pekerjaan yang telah terjadi.",
+  "options": [
+   "Benar",
+   "Salah"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Benar. Madhi berarti lampau.",
+   "Keliru. Yang sedang atau akan terjadi adalah mudhari’."
+  ],
+  "errorTag": "madhi-mudhari’",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "r1",
+  "chapter": 4,
+  "type": "multiple_choice",
+  "question": "الصدق منجاة — kedudukan kata الصدق?",
+  "options": [
+   "Mubtada’",
+   "Khobar",
+   "Fa’il"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Benar. Isim di awal tanpa fi’il, jadi mubtada’.",
+   "Khobar ada pada kata kedua.",
+   "Tidak ada fi’il, jadi tidak ada fa’il."
+  ],
+  "errorTag": "baca tanpa harakat",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "r2",
+  "chapter": 4,
+  "type": "multiple_choice",
+  "question": "العلم نور — harakat akhir kata نور?",
+  "options": [
+   "Dhammah",
+   "Fathah",
+   "Kasrah"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Benar. Khobar marfu’, jadi نُورٌ.",
+   "Fathah untuk manshub, sedangkan khobar di sini marfu’.",
+   "Kasrah untuk majrur."
+  ],
+  "errorTag": "baca tanpa harakat",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ },
+ {
+  "id": "r3",
+  "chapter": 4,
+  "type": "multiple_choice",
+  "question": "الله غفور — kedudukan kata غفور?",
+  "options": [
+   "Mubtada’",
+   "Khobar",
+   "Maf’ul bih"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Mubtada’ adalah kata pertama, yaitu الله.",
+   "Benar. غفور memberi kabar tentang الله.",
+   "Maf’ul bih butuh fi’il."
+  ],
+  "errorTag": "baca tanpa harakat",
+  "difficulty": 1,
+  "xp": 10,
+  "status": "draft",
+  "source": "Draf internal, perlu validasi pengajar"
+ }
+]

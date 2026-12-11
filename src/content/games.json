@@ -1,0 +1,41 @@
+{
+ "irab": {
+  "title": "I’rab Tap",
+  "goal": "Menentukan kedudukan dan tanda i’rab tiap kata.",
+  "choices": [
+   "Mubtada’ — dhammah",
+   "Khobar — dhammah",
+   "Fa’il — dhammah",
+   "Maf’ul bih — fathah"
+  ],
+  "words": [
+   {
+    "ar": "اَلْعِلْمُ",
+    "answer": "Mubtada’ — dhammah",
+    "reason": "Isim di awal kalimat tanpa fi’il, maka mubtada’ marfu’ dengan dhammah."
+   },
+   {
+    "ar": "نَافِعٌ",
+    "answer": "Khobar — dhammah",
+    "reason": "نَافِعٌ memberi kabar tentang اَلْعِلْمُ, maka khobar marfu’ dengan dhammah."
+   }
+  ],
+  "status": "draft"
+ },
+ "tashrif": {
+  "title": "Tashrif Puzzle",
+  "goal": "Menguasai pola perubahan kata.",
+  "madhi": "نَصَرَ",
+  "meaning": "telah menolong",
+  "mudhari": "يَنْصُرُ",
+  "masdar": "نَصْرًا",
+  "tiles": [
+   "يَنْصُرُ",
+   "يَنْصَرُ",
+   "نَصْرًا",
+   "نُصْرًا"
+  ],
+  "explain": "Pola نَصَرَ – يَنْصُرُ – نَصْرًا: mudhari’ berawalan ي dan ‘ain fi’il berdhammah.",
+  "status": "draft"
+ }
+}
