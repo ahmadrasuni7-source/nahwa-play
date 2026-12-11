@@ -43,3 +43,7 @@ Tambahkan bab di `chapters.json` dan soal di `questions.json` (isi `explanations
 4. Alamat: https://USERNAME.github.io/nahwa-play/
 
 Bila nama repositori berbeda, ubah `BASE_PATH` di `deploy.yml`.
+
+## Efek suara dan haptik
+
+`src/feedback.js` membuat suara dengan Web Audio (tanpa berkas audio, jadi tetap offline) dan getaran lewat `navigator.vibrate`. Keduanya bisa dimatikan di Profil.

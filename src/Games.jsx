@@ -3,6 +3,7 @@ import { useStore } from './store.jsx'
 import { touch } from './logic.js'
 import { games } from './content/index.js'
 import Ar from './Ar.jsx'
+import { sfx } from './feedback.js'
 
 const award = (update, key) =>
   update((st) => { if (!st.seen[key]) { st.seen[key] = 1; st.xp += 15 } touch(st); return st })
@@ -26,10 +27,11 @@ export function IrabTap({ onExit }) {
   const pick = (c) => {
     const w = g.words[i]
     if (c === w.answer) {
+      sfx('ok')
       setMsg({ ok: true, t: 'Benar. ' + w.reason })
       if (i + 1 >= g.words.length) award(update, 'game-irab')
       setI(i + 1)
-    } else setMsg({ ok: false, t: 'Belum tepat. ' + w.reason })
+    } else { sfx('bad'); setMsg({ ok: false, t: 'Belum tepat. ' + w.reason }) }
   }
   return (
     <>
@@ -64,6 +66,7 @@ export function TashrifPuzzle({ onExit }) {
   const check = () => {
     const ok = a === g.mudhari && b === g.masdar
     setRes(ok)
+    sfx(ok ? 'ok' : 'bad')
     if (ok) award(update, 'game-tashrif')
   }
   return (

@@ -3,6 +3,7 @@ import { useStore } from './store.jsx'
 import { answer, gain } from './logic.js'
 import { byId } from './content/index.js'
 import Ar from './Ar.jsx'
+import { sfx } from './feedback.js'
 
 export default function Quiz({ ids, mode, onDone, onExit }) {
   const { s, update } = useStore()
@@ -16,6 +17,7 @@ export default function Quiz({ ids, mode, onDone, onExit }) {
 
   const check = () => {
     const ok = sel === q.answer
+    sfx(ok ? 'ok' : 'bad')
     setXp((x) => x + gain(s, q, ok, mode))
     if (ok) setScore((c) => c + 1)
     update((st) => { answer(st, q, ok, mode); return st })
@@ -40,7 +42,7 @@ export default function Quiz({ ids, mode, onDone, onExit }) {
       {q.options.map((o, k) => {
         const c = ans == null ? (sel === k ? 'sel' : '') : k === q.answer ? 'ok' : k === ans ? 'no' : ''
         return (
-          <button key={k} className={`opt ${c}`} disabled={ans != null} onClick={() => setSel(k)}>
+          <button key={k} className={`opt ${c}`} disabled={ans != null} onClick={() => { setSel(k); sfx('tap') }}>
             <Ar t={o} />
           </button>
         )

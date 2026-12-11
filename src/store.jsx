@@ -1,11 +1,12 @@
 import { createContext, useContext, useEffect, useState, useCallback } from 'react'
 import { get, set } from 'idb-keyval'
 import { today } from './logic.js'
+import { setPrefs } from './feedback.js'
 
 const KEY = 'nahwa-play-v1'
 export const initial = {
   goal: null, xp: 0, streak: 0, last: '', open: 1,
-  done: {}, seen: {}, rep: {}, day: {}, harakat: true, hp: 5, hd: '',
+  done: {}, seen: {}, rep: {}, day: {}, harakat: true, sound: true, haptic: true, hp: 5, hd: '',
 }
 const Ctx = createContext(null)
 export const useStore = () => useContext(Ctx)
@@ -26,6 +27,10 @@ export function StoreProvider({ children }) {
       setS(st)
     }
   }, [])
+
+  useEffect(() => {
+    if (s) setPrefs(s)
+  }, [s])
 
   useEffect(() => {
     if (s) set(KEY, s).catch(() => setError('Penyimpanan penuh atau dinonaktifkan. Ekspor progres secara berkala.'))

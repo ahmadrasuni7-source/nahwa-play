@@ -7,6 +7,7 @@ import Quiz from './Quiz.jsx'
 import { IrabTap, TashrifPuzzle } from './Games.jsx'
 import Profile from './Profile.jsx'
 import Ar from './Ar.jsx'
+import { sfx } from './feedback.js'
 
 const OFF = [0, 36, 54, 36, 0, -36, -54, -36]
 const PLACEMENT = ['a1', 'b1', 'c1', 'b3']
@@ -21,6 +22,7 @@ export default function App() {
   const done = ({ score, total, xp }) => {
     const copy = structuredClone(s)
     const r = finish(copy, { mode: v.mode, ch: v.ch, score, total })
+    sfx(['🎉', '🧭', '🔁'].includes(r.icon) ? 'done' : 'bad')
     update(() => copy)
     go('result', { r, score, total, xp })
   }

@@ -37,6 +37,11 @@ export default function Profile({ onGo }) {
         <label><input type="checkbox" checked={s.harakat} onChange={(e) => update((st) => { st.harakat = e.target.checked; return st })} /> Tampilkan harakat</label>
       </div>
       <div className="card">
+        <label><input type="checkbox" checked={s.sound} onChange={(e) => update((st) => { st.sound = e.target.checked; return st })} /> Efek suara</label><br />
+        <label><input type="checkbox" checked={s.haptic} onChange={(e) => update((st) => { st.haptic = e.target.checked; return st })} /> Getaran (haptik)</label>
+        <div className="mute">Getaran bekerja di Chrome Android; iPhone tidak mendukungnya.</div>
+      </div>
+      <div className="card">
         <b>Cadangkan progres</b>
         <button className="btn sec" onClick={exportFile}>Ekspor ke berkas</button>
         <button className="btn sec" onClick={() => file.current.click()}>Impor dari berkas</button>
